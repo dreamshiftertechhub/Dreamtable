@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "DreamTable — Come hungry. Leave talking.",
+      "hasCanvas": false,
+      "bodyTextLen": 2421,
+      "bodyTextHash": "b25e1193864343f4761c94485d7fd5a6268b4f745ed1e811300813929b9a32e5",
+      "bodyTextPrefix": "DreamTable RESTAURANT MENU ORDER RESERVATIONS CATERING OUR STORY",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/finish-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "DreamTable — Come hungry. Leave talking.",
+      "hasCanvas": false,
+      "bodyTextLen": 2355,
+      "bodyTextHash": "ce7ec6266a0ff446c5a089b5c67b3f3ea68a3748ff2d5e2af1f94943c712dd5d",
+      "bodyTextPrefix": "DreamTable Dinner · 5:00 PM – 10:30 PM Come hungry. Leave talkin",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/finish-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/finish-home.json"
+}
